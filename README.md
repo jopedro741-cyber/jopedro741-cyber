@@ -2,7 +2,7 @@
 
 **Suporte Técnico N1 | Service Desk | GLPI, Windows, Redes e SQL | Estudante de ADS**
 
-Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UFBRA, com foco em suporte técnico N1 e service desk. Busco minha primeira oportunidade na área, aplicando estudos práticos em atendimento a usuários, registro e acompanhamento de chamados, Windows, redes e consultas SQL.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UniUnica, com foco em suporte técnico N1 e service desk. Busco minha primeira oportunidade na área, aplicando estudos práticos em atendimento a usuários, registro e acompanhamento de chamados, Windows, redes e consultas SQL.
 
 📍 Iguaba Grande, RJ, Brasil · 💻 Disponibilidade para trabalho remoto, inclusive em período noturno.
 
@@ -22,7 +22,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (ADS) na UFBRA, com foco em 
 
 ## 🎓 Formação
 
-- Análise e Desenvolvimento de Sistemas (ADS) — UFBRA (em andamento)
+- Análise e Desenvolvimento de Sistemas (ADS) — Centro Universitário UniUnica (em andamento)
 
 ## 📫 Contato
 
